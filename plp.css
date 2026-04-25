@@ -1,0 +1,157 @@
+:root {
+  --bg: #f8f8f8;
+  --text: #111;
+  --white: #fff;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+}
+
+/* Header */
+.plpHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+.plpLogo {
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+.plpNav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.plpCartBtn {
+  background: #eee;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* Hero */
+.plpHero {
+  padding: 40px;
+}
+
+.plpHero h2 {
+  font-size: 36px;
+  margin: 0 0 10px;
+}
+
+.plpHero p {
+  color: #666;
+}
+
+/* Grid */
+.plpGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  padding: 0 40px 40px;
+}
+
+.plpCard {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.plpImage {
+  height: 180px;
+  background: linear-gradient(135deg, #e8e2d6, #d6d0c4);
+}
+
+.plpCardBody {
+  padding: 16px;
+}
+
+.plpCard h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.price {
+  font-weight: 600;
+  margin: 5px 0 10px;
+}
+
+.plpVariantSelect {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.plpAddBtn {
+  width: 100%;
+  padding: 10px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* Drawer */
+.plpDrawerOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.plpDrawerOverlay.open {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.plpDrawerPanel {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 350px;
+  height: 100%;
+  background: white;
+  padding: 20px;
+  transform: translateX(100%);
+  transition: 0.3s;
+  box-shadow: -4px 0 10px rgba(0,0,0,0.1);
+}
+
+.plpDrawerOverlay.open .plpDrawerPanel {
+  transform: translateX(0);
+}
+
+/* Toast */
+.plpToast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  opacity: 0;
+}
+
+.plpToast.show {
+  opacity: 1;
+}

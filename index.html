@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PLP</title>
+  <link rel="stylesheet" href="plp.css" />
+</head>
+<body>
+
+  <header class="plpHeader">
+    <h1 class="plpLogo">NORTHGRAIN</h1>
+    <nav class="plpNav">
+      <a href="#">Shop</a>
+      <a href="#">About</a>
+    </nav>
+    <button class="plpCartBtn" data-cart-toggle>
+      Cart (<span data-cart-count>0</span>)
+    </button>
+  </header>
+
+  <section class="plpHero">
+    <h2 data-collection-title></h2>
+    <p data-collection-subtitle></p>
+  </section>
+
+  <section class="plpGrid" data-grid-mount></section>
+
+  <div class="plpDrawer" data-drawer-mount></div>
+  <div class="plpToast" data-toast></div>
+
+  <script>
+    window.shopifyLiquidValuesPLP = {
+      products: [
+        {
+          id: "1",
+          name: "Lumen Ceramic Mug",
+          price: 1290,
+          variants: [
+            { id: "v1", name: "Ivory", price: 1290 },
+            { id: "v2", name: "Black", price: 1390 }
+          ]
+        },
+        {
+          id: "2",
+          name: "Harbor Tumbler",
+          price: 890,
+          variants: [
+            { id: "v3", name: "Smoke", price: 890 },
+            { id: "v4", name: "Steel", price: 990 }
+          ]
+        },
+        {
+          id: "3",
+          name: "Kiln Carafe",
+          price: 2190,
+          variants: [
+            { id: "v5", name: "Terracotta", price: 2190 },
+            { id: "v6", name: "Clay", price: 2290 }
+          ]
+        }
+      ]
+    };
+  </script>
+
+  <script src="plp.js"></script>
+</body>
+</html>
